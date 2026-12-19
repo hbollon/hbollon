@@ -27,7 +27,7 @@ Outside of code, you’ll find me at the gym, playing airsoft, or enjoying anyth
 
 #### 👷 Check out what I'm currently working on
 
-- [hbollon/go-edlib](https://github.com/hbollon/go-edlib) - 📚 String comparison and edit distance algorithms library, featuring : Levenshtein, LCS, Hamming, Damerau levenshtein (OSA and Adjacent transpositions algorithms), Jaro-Winkler, Cosine, etc... (6 days ago)
+- [hbollon/go-edlib](https://github.com/hbollon/go-edlib) - 📚 String comparison and edit distance algorithms library, featuring : Levenshtein, LCS, Hamming, Damerau levenshtein (OSA and Adjacent transpositions algorithms), Jaro-Winkler, Cosine, etc... (1 week ago)
 - [hbollon/shift](https://github.com/hbollon/shift) - ⏱️ Work-hours tracker plugin for the Noctalia shell (v5). One-click check in/out, smart automation and an overtime balance. Theme-native, local-only data. (1 month ago)
 - [noctalia-dev/community-plugins](https://github.com/noctalia-dev/community-plugins) - Community plugins for Noctalia. (1 month ago)
 - [hbollon/portfolio-nuxt](https://github.com/hbollon/portfolio-nuxt) - 🌌 A modern space-themed developer portfolio built with Nuxt 4 and Strapi CMS. Statically generated, multilingual (EN/FR), powered by Tailwind CSS with CI/CD and AWS deployment. (1 month ago)
@@ -43,8 +43,8 @@ Outside of code, you’ll find me at the gym, playing airsoft, or enjoying anyth
 
 #### 🔭 Latest releases I've contributed to
 
-- [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia) ([v5.8.0](https://github.com/noctalia-dev/noctalia/releases/tag/v5.8.0), 4 days ago) - A sleek, customizable desktop shell crafted for Wayland.
-- [hbollon/go-edlib](https://github.com/hbollon/go-edlib) ([v1.9.0](https://github.com/hbollon/go-edlib/releases/tag/v1.9.0), 6 days ago) - 📚 String comparison and edit distance algorithms library, featuring : Levenshtein, LCS, Hamming, Damerau levenshtein (OSA and Adjacent transpositions algorithms), Jaro-Winkler, Cosine, etc...
+- [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia) ([v5.8.0](https://github.com/noctalia-dev/noctalia/releases/tag/v5.8.0), 5 days ago) - A sleek, customizable desktop shell crafted for Wayland.
+- [hbollon/go-edlib](https://github.com/hbollon/go-edlib) ([v1.9.0](https://github.com/hbollon/go-edlib/releases/tag/v1.9.0), 1 week ago) - 📚 String comparison and edit distance algorithms library, featuring : Levenshtein, LCS, Hamming, Damerau levenshtein (OSA and Adjacent transpositions algorithms), Jaro-Winkler, Cosine, etc...
 - [swissgeo/service-drawings](https://github.com/swissgeo/service-drawings) ([v0.4.0](https://github.com/swissgeo/service-drawings/releases/tag/v0.4.0), 1 month ago) - Service to save and serve drawings (kml) to the frontend
 - [hbollon/shift](https://github.com/hbollon/shift) ([v1.0.2](https://github.com/hbollon/shift/releases/tag/v1.0.2), 1 month ago) - ⏱️ Work-hours tracker plugin for the Noctalia shell (v5). One-click check in/out, smart automation and an overtime balance. Theme-native, local-only data.
 - [Ishidawg/LeShade](https://github.com/Ishidawg/LeShade) ([2.5.0](https://github.com/Ishidawg/LeShade/releases/tag/2.5.0), 5 months ago) - An ReShade manager for linux.
