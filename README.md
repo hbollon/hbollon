@@ -43,7 +43,7 @@ Outside of code, you’ll find me at the gym, playing airsoft, or enjoying anyth
 
 #### 🔭 Latest releases I've contributed to
 
-- [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia) ([v5.8.0](https://github.com/noctalia-dev/noctalia/releases/tag/v5.8.0), 5 days ago) - A sleek, customizable desktop shell crafted for Wayland.
+- [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia) ([v5.8.0](https://github.com/noctalia-dev/noctalia/releases/tag/v5.8.0), 6 days ago) - A sleek, customizable desktop shell crafted for Wayland.
 - [hbollon/go-edlib](https://github.com/hbollon/go-edlib) ([v1.9.0](https://github.com/hbollon/go-edlib/releases/tag/v1.9.0), 1 week ago) - 📚 String comparison and edit distance algorithms library, featuring : Levenshtein, LCS, Hamming, Damerau levenshtein (OSA and Adjacent transpositions algorithms), Jaro-Winkler, Cosine, etc...
 - [swissgeo/service-drawings](https://github.com/swissgeo/service-drawings) ([v0.4.0](https://github.com/swissgeo/service-drawings/releases/tag/v0.4.0), 1 month ago) - Service to save and serve drawings (kml) to the frontend
 - [hbollon/shift](https://github.com/hbollon/shift) ([v1.0.2](https://github.com/hbollon/shift/releases/tag/v1.0.2), 1 month ago) - ⏱️ Work-hours tracker plugin for the Noctalia shell (v5). One-click check in/out, smart automation and an overtime balance. Theme-native, local-only data.
