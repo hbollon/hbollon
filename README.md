@@ -29,7 +29,7 @@ Outside of code, you’ll find me at the gym, playing airsoft, or enjoying anyth
 
 - [hbollon/go-edlib](https://github.com/hbollon/go-edlib) - 📚 String comparison and edit distance algorithms library, featuring : Levenshtein, LCS, Hamming, Damerau levenshtein (OSA and Adjacent transpositions algorithms), Jaro-Winkler, Cosine, etc... (1 week ago)
 - [hbollon/shift](https://github.com/hbollon/shift) - ⏱️ Work-hours tracker plugin for the Noctalia shell (v5). One-click check in/out, smart automation and an overtime balance. Theme-native, local-only data. (1 month ago)
-- [noctalia-dev/community-plugins](https://github.com/noctalia-dev/community-plugins) - Community plugins for Noctalia. (1 month ago)
+- [noctalia-dev/community-plugins](https://github.com/noctalia-dev/community-plugins) - Community plugins for Noctalia. (2 months ago)
 - [hbollon/portfolio-nuxt](https://github.com/hbollon/portfolio-nuxt) - 🌌 A modern space-themed developer portfolio built with Nuxt 4 and Strapi CMS. Statically generated, multilingual (EN/FR), powered by Tailwind CSS with CI/CD and AWS deployment. (2 months ago)
 - [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia) - A sleek, customizable desktop shell crafted for Wayland. (2 months ago)
 
@@ -51,7 +51,7 @@ Outside of code, you’ll find me at the gym, playing airsoft, or enjoying anyth
 
 #### 🔨 Latest Pull Requests I published
 
-- [feat(shift): add Shift, a work-hours tracker](https://github.com/noctalia-dev/community-plugins/pull/1145) on [noctalia-dev/community-plugins](https://github.com/noctalia-dev/community-plugins) (1 month ago)
+- [feat(shift): add Shift, a work-hours tracker](https://github.com/noctalia-dev/community-plugins/pull/1145) on [noctalia-dev/community-plugins](https://github.com/noctalia-dev/community-plugins) (2 months ago)
 - [fix(panel): destroy a closing panel before unregistering it](https://github.com/noctalia-dev/noctalia/pull/4921) on [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia) (2 months ago)
 - [docs: add general API documentation to readme](https://github.com/swissgeo/service-drawings/pull/17) on [swissgeo/service-drawings](https://github.com/swissgeo/service-drawings) (3 months ago)
 - [GPS-951: set cache-control no-store on drawings](https://github.com/swissgeo/service-drawings/pull/15) on [swissgeo/service-drawings](https://github.com/swissgeo/service-drawings) (3 months ago)
